@@ -1,0 +1,3 @@
+Fetch Invoice Queue Counts
+
+Call this tool only when the operator asks for current invoice queue counts. Set days to the number 30. It reads live PostgreSQL-backed invoice metrics and returns pending (awaiting approval) and exceptions (records needing correction). Do not call it for procedural guidance, a disputed charge, a release request, or a follow-up that can be answered from this session. This tool reads aggregate counts only.
